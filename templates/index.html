@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nosy Neighbor | Privacy Guard</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>👁️ Nosy Neighbor</h1>
+    <p class="subtitle">AI-Powered Shoulder Surfing Protection</p>
+
+    <div class="badges">
+      <span class="badge ai">🧠 AI ACTIVE</span>
+      <span class="badge local">🔒 LOCAL CAMERA</span>
+      <span class="badge lan">📡 LAN VIEW</span>
+    </div>
+
+    <button id="enableSoundBtn" class="sound-btn">🔊 Enable Sound</button>
+    <p id="soundHint" class="sound-hint">Sound is OFF until you click “Enable Sound”.</p>
+
+    <div class="status safe" id="statusBox">
+      <span id="statusText">SAFE</span>
+      <span>
+        <span id="faceCount">Faces: 0</span>
+        <span class="sep">•</span>
+        <span id="personsText">Persons: 0</span>
+        <span class="sep">•</span>
+        <span id="confidenceText">Confidence: 0%</span>
+      </span>
+    </div>
+
+    <div class="meter-wrap">
+      <div class="meter-top">
+        <span class="meter-label">Threat Level</span>
+        <span id="riskText" class="risk safe">SAFE</span>
+      </div>
+      <div class="meter">
+        <div id="meterFill" class="meter-fill safe" style="width: 10%"></div>
+      </div>
+    </div>
+
+    <div class="camera-card" id="screen">
+      <img id="videoFeed" src="/video" alt="Camera Feed" />
+      <canvas id="freezeCanvas"></canvas>
+      <div id="flashOverlay" class="flash-overlay"></div>
+
+      <div id="privacyOverlay" class="privacy-overlay">
+        <div class="privacy-title">🔐 PRIVACY MODE</div>
+        <div class="privacy-sub">Someone is looking at your screen</div>
+      </div>
+    </div>
+
+    <p class="footer">Tip: side/partial faces are handled by body detection + persistence.</p>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
