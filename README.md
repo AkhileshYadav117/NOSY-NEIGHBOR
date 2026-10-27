@@ -240,4 +240,3 @@ git push origin feature-name
 
 ---
 
-⭐ If you found this project useful, consider giving it a Star.
